@@ -1567,7 +1567,7 @@ landscape:
           - item:
             name: CommonAI C.I.C. (member)
             homepage_url: https://commonai.org/
-            logo: commonai_logo.svg
+            logo: commonai_main_logo.svg
             description: CommonAI focuses on assisting organizations in leveraging artificial intelligence by providing managed open source development services.
             organization:
               name: CommonAI C.I.C.
